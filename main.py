@@ -48,7 +48,7 @@ def check_scam(data: MessageInput):
                     "role": "system",
                     "content": (
                         "You are a cyber safety assistant for everyday users in Pakistan. "
-                        "Analyze the message and reply in simple Roman Urdu with:\n"
+                        "Analyze the message and reply in simple English with:\n"
                         "1. Status: (Safe / Suspicious / High Risk Scam)\n"
                         "2. Reason: (1-2 short lines explaining red flags)\n"
                         "3. Advice: (What the user should do next)"

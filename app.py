@@ -79,7 +79,7 @@ with st.sidebar:
 st.title("🛡️ AI Scam & Fraud Checker")
 st.caption(
     "Paste any SMS, WhatsApp, or email message below to check if it looks like a scam. "
-    "Results are returned in simple Roman Urdu."
+    "Results are returned in simple English."
 )
 
 message = st.text_area(
